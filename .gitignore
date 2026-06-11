@@ -1,0 +1,74 @@
+# ============= Python =============
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ============= Archives & installers =============
+*.zip
+*.tar.gz
+*.7z
+*.rar
+*.msi
+
+# 微信临时下载图
+_cgi-bin_mmwebwx-bin_*.jpg
+_webwxgetmsgimg*.jpg
+
+# ============= Large model weights =============
+# 任何超过 100MB 的权重都不能 push 到 GitHub（单文件上限）
+# 这里只排除掉本地有但需要走 download_models.py 的内容
+
+# 主语言模型（~12GB）
+Intelligent-Q-A-System-for-Automotive-Knowledge-master/model/model_weight/
+
+# BLIP / mT5（合计 ~2.7GB）
+Intelligent-Q-A-System-for-Automotive-Knowledge-master/blip_file/
+Intelligent-Q-A-System-for-Automotive-Knowledge-master/mt5_small/
+
+# RoBERTa-base（500MB）
+Intelligent-Q-A-System-for-Automotive-Knowledge-master/roberta/
+
+# 中文 BERT 底座（409MB，仅用于训练，未在运行时加载）
+Intelligent-Q-A-System-for-Automotive-Knowledge-master/bert/
+
+# 训练时保存的 optimizer / scheduler / rng state（每个 ~800MB，纯训练中间产物）
+**/optimizer.pt
+**/scheduler.pt
+**/rng_state*.pth
+**/training_args.bin
+
+# 意图分类器训练产物：5 个 checkpoint × (model.safetensors 400MB + optimizer 800MB) = 6GB+
+# 该模型在 agent_module.py 中已被注释掉，不参与推理，需要时重训即可
+Intelligent-Q-A-System-for-Automotive-Knowledge-master/intent_model_output/
+
+# ============= Redundant alt-weight formats =============
+# 当 .safetensors 存在时不重复提交 .bin / .h5 / .ot
+**/rust_model.ot
+**/tf_model.h5
+**/flax_model.msgpack
+**/*.h5
+**/*.ot
+
+# ============= System / IDE =============
+__MACOSX/
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*.tmp
+
+# ============= Secrets =============
+.env
+*.pem
+*.key
+secrets.yaml
+
+.vscode/
+.idea/
+*.swp
+*.swo

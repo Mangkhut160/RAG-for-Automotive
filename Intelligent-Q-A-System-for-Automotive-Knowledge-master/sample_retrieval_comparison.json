@@ -1,0 +1,92 @@
+[
+  {
+    "question_id": 10,
+    "question": "蓝牙怎么连接手机？",
+    "expanded_queries": [
+      "蓝牙怎么连接手机？",
+      "蓝牙连接怎么连接手机？",
+      "蓝牙配对怎么连接手机？",
+      "Bluetooth怎么连接手机？"
+    ],
+    "original_top1_doc_id": 415,
+    "original_top1_score": 5.797795295715332,
+    "original_top1_overlap": 0,
+    "original_top1_preview": "您的身边。救援中心会引导您联系当地交警或\n政府指定的拖车服务商，将车辆拖至我们的拖车准许到达的地点。（该费用由您自行承担）\n困境救险\n当您的车辆发生陷入路井、路沟、泥泞道路、整车侧翻、坠落悬崖、\n发生翻车、掉落山谷、翻出车道、整车摔入大水沟",
+    "enhanced_top1_doc_id": 415,
+    "enhanced_top1_score": 5.797795295715332,
+    "enhanced_top1_overlap": 0,
+    "enhanced_top1_preview": "您的身边。救援中心会引导您联系当地交警或\n政府指定的拖车服务商，将车辆拖至我们的拖车准许到达的地点。（该费用由您自行承担）\n困境救险\n当您的车辆发生陷入路井、路沟、泥泞道路、整车侧翻、坠落悬崖、\n发生翻车、掉落山谷、翻出车道、整车摔入大水沟"
+  },
+  {
+    "question_id": 26,
+    "question": "倒车影像怎么使用？",
+    "expanded_queries": [
+      "倒车影像怎么使用？",
+      "后视影像怎么使用？",
+      "倒车监视怎么使用？",
+      "倒车摄像头怎么使用？"
+    ],
+    "original_top1_doc_id": 378,
+    "original_top1_score": 4.032025337219238,
+    "original_top1_overlap": 0,
+    "original_top1_preview": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”",
+    "enhanced_top1_doc_id": 378,
+    "enhanced_top1_score": 4.032023906707764,
+    "enhanced_top1_overlap": 0,
+    "enhanced_top1_preview": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”"
+  },
+  {
+    "question_id": 38,
+    "question": "新车磨合期要注意什么？",
+    "expanded_queries": [
+      "新车磨合期要注意什么？",
+      "新车磨合要注意什么？",
+      "磨合期要注意什么？",
+      "车辆磨合要注意什么？"
+    ],
+    "original_top1_doc_id": 378,
+    "original_top1_score": 6.975625038146973,
+    "original_top1_overlap": 0,
+    "original_top1_preview": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”",
+    "enhanced_top1_doc_id": 378,
+    "enhanced_top1_score": 6.975625038146973,
+    "enhanced_top1_overlap": 0,
+    "enhanced_top1_preview": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”"
+  },
+  {
+    "question_id": 17,
+    "question": "自动驻车系统怎么用？",
+    "expanded_queries": [
+      "自动驻车系统怎么用？",
+      "自动驻车怎么用？",
+      "AUTO HOLD怎么用？",
+      "自动泊车制动怎么用？"
+    ],
+    "original_top1_doc_id": 378,
+    "original_top1_score": 4.712434768676758,
+    "original_top1_overlap": 0,
+    "original_top1_preview": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”",
+    "enhanced_top1_doc_id": 378,
+    "enhanced_top1_score": 4.712434768676758,
+    "enhanced_top1_overlap": 0,
+    "enhanced_top1_preview": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”"
+  },
+  {
+    "question_id": 13,
+    "question": "无钥匙进入系统怎么用？",
+    "expanded_queries": [
+      "无钥匙进入系统怎么用？",
+      "无钥匙进入怎么用？",
+      "智能钥匙怎么用？",
+      "感应进入怎么用？"
+    ],
+    "original_top1_doc_id": 378,
+    "original_top1_score": 5.3957600593566895,
+    "original_top1_overlap": 1,
+    "original_top1_preview": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”",
+    "enhanced_top1_doc_id": 378,
+    "enhanced_top1_score": 5.3957600593566895,
+    "enhanced_top1_overlap": 1,
+    "enhanced_top1_preview": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”"
+  }
+]

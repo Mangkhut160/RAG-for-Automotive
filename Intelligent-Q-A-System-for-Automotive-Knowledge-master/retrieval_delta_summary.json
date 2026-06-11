@@ -1,0 +1,48 @@
+{
+  "improved": [
+    {
+      "question_id": 10,
+      "question": "蓝牙怎么连接手机？",
+      "original_max_relevance": 1,
+      "enhanced_max_relevance": 2
+    },
+    {
+      "question_id": 46,
+      "question": "三角警示牌在哪里？",
+      "original_max_relevance": 1,
+      "enhanced_max_relevance": 3
+    },
+    {
+      "question_id": 47,
+      "question": "补胎工具怎么使用？",
+      "original_max_relevance": 1,
+      "enhanced_max_relevance": 2
+    }
+  ],
+  "regressed": [
+    {
+      "question_id": 3,
+      "question": "座椅加热功能怎么使用？",
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 1
+    },
+    {
+      "question_id": 6,
+      "question": "安全气囊在什么位置？",
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 1
+    },
+    {
+      "question_id": 14,
+      "question": "防冻液怎么检查？",
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 1
+    },
+    {
+      "question_id": 34,
+      "question": "保险丝在哪里？",
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 1
+    }
+  ]
+}

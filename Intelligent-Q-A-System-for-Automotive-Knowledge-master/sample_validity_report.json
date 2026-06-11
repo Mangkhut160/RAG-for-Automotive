@@ -1,0 +1,685 @@
+{
+  "summary": {
+    "total_questions": 50,
+    "valid_samples": 23,
+    "invalid_samples": 27,
+    "invalid_but_in_manual": 25,
+    "invalid_not_in_manual": 2
+  },
+  "valid_samples": [
+    {
+      "question_id": 3,
+      "question": "座椅加热功能怎么使用？",
+      "max_relevance": 4,
+      "relevant_count": 1,
+      "found_keywords": [
+        "座椅加热"
+      ],
+      "all_keywords": [
+        "座椅加热"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 5,
+      "question": "如何调节空调温度？",
+      "max_relevance": 4,
+      "relevant_count": 4,
+      "found_keywords": [
+        "空调",
+        "温度"
+      ],
+      "all_keywords": [
+        "空调",
+        "温度"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 6,
+      "question": "安全气囊在什么位置？",
+      "max_relevance": 4,
+      "relevant_count": 2,
+      "found_keywords": [
+        "安全气囊",
+        "气囊"
+      ],
+      "all_keywords": [
+        "安全气囊",
+        "气囊"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 11,
+      "question": "HUD抬头显示怎么调节？",
+      "max_relevance": 4,
+      "relevant_count": 4,
+      "found_keywords": [
+        "HUD",
+        "抬头显示"
+      ],
+      "all_keywords": [
+        "HUD",
+        "抬头显示"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 12,
+      "question": "后备箱怎么电动打开？",
+      "max_relevance": 4,
+      "relevant_count": 1,
+      "found_keywords": [],
+      "all_keywords": [
+        "后备箱"
+      ],
+      "in_manual": false
+    },
+    {
+      "question_id": 14,
+      "question": "防冻液怎么检查？",
+      "max_relevance": 4,
+      "relevant_count": 3,
+      "found_keywords": [
+        "防冻液"
+      ],
+      "all_keywords": [
+        "防冻液"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 16,
+      "question": "如何设置尾门开启角度？",
+      "max_relevance": 4,
+      "relevant_count": 1,
+      "found_keywords": [
+        "尾门"
+      ],
+      "all_keywords": [
+        "尾门"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 17,
+      "question": "自动驻车系统怎么用？",
+      "max_relevance": 4,
+      "relevant_count": 1,
+      "found_keywords": [
+        "驻车"
+      ],
+      "all_keywords": [
+        "驻车"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 18,
+      "question": "全景天窗怎么打开？",
+      "max_relevance": 4,
+      "relevant_count": 2,
+      "found_keywords": [
+        "天窗"
+      ],
+      "all_keywords": [
+        "天窗"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 20,
+      "question": "保养周期是多少公里？",
+      "max_relevance": 4,
+      "relevant_count": 2,
+      "found_keywords": [
+        "保养",
+        "周期"
+      ],
+      "all_keywords": [
+        "保养",
+        "周期"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 21,
+      "question": "车辆怎么启动？",
+      "max_relevance": 4,
+      "relevant_count": 3,
+      "found_keywords": [
+        "启动",
+        "车辆"
+      ],
+      "all_keywords": [
+        "启动",
+        "车辆"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 27,
+      "question": "360全景影像怎么打开？",
+      "max_relevance": 4,
+      "relevant_count": 2,
+      "found_keywords": [
+        "360",
+        "全景影像"
+      ],
+      "all_keywords": [
+        "360",
+        "全景影像"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 29,
+      "question": "方向盘加热怎么开启？",
+      "max_relevance": 4,
+      "relevant_count": 3,
+      "found_keywords": [
+        "方向盘加热"
+      ],
+      "all_keywords": [
+        "方向盘加热"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 32,
+      "question": "制动液多久更换？",
+      "max_relevance": 4,
+      "relevant_count": 1,
+      "found_keywords": [
+        "制动液"
+      ],
+      "all_keywords": [
+        "制动液"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 33,
+      "question": "冷却液怎么检查？",
+      "max_relevance": 4,
+      "relevant_count": 2,
+      "found_keywords": [
+        "冷却液"
+      ],
+      "all_keywords": [
+        "冷却液"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 34,
+      "question": "保险丝在哪里？",
+      "max_relevance": 4,
+      "relevant_count": 1,
+      "found_keywords": [
+        "保险丝"
+      ],
+      "all_keywords": [
+        "保险丝"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 36,
+      "question": "遥控钥匙电池怎么换？",
+      "max_relevance": 4,
+      "relevant_count": 1,
+      "found_keywords": [
+        "钥匙电池"
+      ],
+      "all_keywords": [
+        "钥匙电池"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 39,
+      "question": "轮胎怎么保养？",
+      "max_relevance": 4,
+      "relevant_count": 3,
+      "found_keywords": [
+        "保养",
+        "轮胎"
+      ],
+      "all_keywords": [
+        "保养",
+        "轮胎"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 40,
+      "question": "车身怎么清洁？",
+      "max_relevance": 3,
+      "relevant_count": 1,
+      "found_keywords": [
+        "清洁"
+      ],
+      "all_keywords": [
+        "清洁"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 42,
+      "question": "车辆故障灯亮了怎么办？",
+      "max_relevance": 4,
+      "relevant_count": 1,
+      "found_keywords": [
+        "车辆",
+        "故障灯"
+      ],
+      "all_keywords": [
+        "车辆",
+        "故障灯"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 43,
+      "question": "电瓶没电了怎么启动？",
+      "max_relevance": 3,
+      "relevant_count": 2,
+      "found_keywords": [
+        "启动",
+        "电瓶"
+      ],
+      "all_keywords": [
+        "启动",
+        "电瓶"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 48,
+      "question": "安全带怎么正确佩戴？",
+      "max_relevance": 4,
+      "relevant_count": 4,
+      "found_keywords": [
+        "安全带"
+      ],
+      "all_keywords": [
+        "安全带"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 49,
+      "question": "儿童安全座椅怎么安装？",
+      "max_relevance": 4,
+      "relevant_count": 3,
+      "found_keywords": [],
+      "all_keywords": [],
+      "in_manual": false
+    }
+  ],
+  "invalid_samples": [
+    {
+      "question_id": 1,
+      "question": "领克汽车的客户服务热线是多少？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "热线"
+      ],
+      "all_keywords": [
+        "热线"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 2,
+      "question": "如何打开前机舱盖？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "机舱盖"
+      ],
+      "all_keywords": [
+        "机舱盖"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 4,
+      "question": "自适应巡航系统怎么开启？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "自适应巡航"
+      ],
+      "all_keywords": [
+        "自适应巡航"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 7,
+      "question": "儿童锁怎么设置？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "儿童锁"
+      ],
+      "all_keywords": [
+        "儿童锁"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 8,
+      "question": "如何更换雨刮片？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "雨刮",
+        "雨刮片"
+      ],
+      "all_keywords": [
+        "雨刮",
+        "雨刮片"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 9,
+      "question": "胎压监测系统怎么用？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "胎压"
+      ],
+      "all_keywords": [
+        "胎压"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 10,
+      "question": "蓝牙怎么连接手机？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "蓝牙",
+        "连接"
+      ],
+      "all_keywords": [
+        "蓝牙",
+        "连接"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 13,
+      "question": "无钥匙进入系统怎么用？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "无钥匙",
+        "进入"
+      ],
+      "all_keywords": [
+        "无钥匙",
+        "进入"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 15,
+      "question": "OTA升级怎么操作？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "OTA",
+        "升级"
+      ],
+      "all_keywords": [
+        "OTA",
+        "升级"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 19,
+      "question": "氛围灯怎么设置？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "氛围灯"
+      ],
+      "all_keywords": [
+        "氛围灯"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 22,
+      "question": "如何切换驾驶模式？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "驾驶模式"
+      ],
+      "all_keywords": [
+        "驾驶模式"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 23,
+      "question": "能量回收系统怎么设置？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "能量回收"
+      ],
+      "all_keywords": [
+        "能量回收"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 24,
+      "question": "坡道辅助系统怎么用？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "坡道辅助"
+      ],
+      "all_keywords": [
+        "坡道辅助"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 25,
+      "question": "陡坡缓降系统怎么开启？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "陡坡缓降"
+      ],
+      "all_keywords": [
+        "陡坡缓降"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 26,
+      "question": "倒车影像怎么使用？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [],
+      "all_keywords": [
+        "倒车影像"
+      ],
+      "in_manual": false
+    },
+    {
+      "question_id": 28,
+      "question": "自动泊车怎么操作？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "泊车"
+      ],
+      "all_keywords": [
+        "泊车"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 30,
+      "question": "座椅通风怎么使用？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "座椅通风"
+      ],
+      "all_keywords": [
+        "座椅通风"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 31,
+      "question": "如何检查机油？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "机油"
+      ],
+      "all_keywords": [
+        "机油"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 35,
+      "question": "如何更换保险丝？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "保险丝"
+      ],
+      "all_keywords": [
+        "保险丝"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 37,
+      "question": "车辆长期停放要注意什么？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "车辆"
+      ],
+      "all_keywords": [
+        "车辆"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 38,
+      "question": "新车磨合期要注意什么？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [],
+      "all_keywords": [],
+      "in_manual": false
+    },
+    {
+      "question_id": 41,
+      "question": "道路救援电话是多少？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "电话",
+        "道路救援"
+      ],
+      "all_keywords": [
+        "电话",
+        "道路救援"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 44,
+      "question": "紧急情况下怎么解锁车门？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "解锁",
+        "车门"
+      ],
+      "all_keywords": [
+        "解锁",
+        "车门"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 45,
+      "question": "牵引车辆要注意什么？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "车辆",
+        "牵引"
+      ],
+      "all_keywords": [
+        "车辆",
+        "牵引"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 46,
+      "question": "三角警示牌在哪里？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "三角",
+        "警示牌"
+      ],
+      "all_keywords": [
+        "三角",
+        "警示牌"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 47,
+      "question": "补胎工具怎么使用？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "补胎"
+      ],
+      "all_keywords": [
+        "补胎"
+      ],
+      "in_manual": true
+    },
+    {
+      "question_id": 50,
+      "question": "防盗系统怎么开启？",
+      "max_relevance": 1,
+      "relevant_count": 0,
+      "found_keywords": [
+        "防盗"
+      ],
+      "all_keywords": [
+        "防盗"
+      ],
+      "in_manual": true
+    }
+  ]
+}

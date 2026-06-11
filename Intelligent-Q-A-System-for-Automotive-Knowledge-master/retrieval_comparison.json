@@ -1,0 +1,1825 @@
+{
+  "summary": {
+    "total_questions": 49,
+    "original_relevant_count": 46,
+    "enhanced_relevant_count": 46,
+    "improved_count": 0,
+    "regressed_count": 0,
+    "original_recall_rate": 93.9,
+    "enhanced_recall_rate": 93.9,
+    "improvement": 0.0,
+    "expansion_triggered_count": 0,
+    "expansion_triggered_rate": 0.0,
+    "expansion_reason_counts": {}
+  },
+  "detailed_results": [
+    {
+      "question_id": 1,
+      "question": "领克汽车的客户服务热线是多少？",
+      "key_terms": [
+        "客户服务热线",
+        "客户服务",
+        "服务热线"
+      ],
+      "expanded_queries": [
+        "领克汽车的客户服务热线是多少？",
+        "领克汽车的客服热线是多少？",
+        "领克汽车的客户服务是多少？",
+        "领克汽车的服务热线是多少？"
+      ],
+      "search_keywords": [
+        "客户服务热线",
+        "客服热线",
+        "客户服务",
+        "服务热线",
+        "客服电话",
+        "4006-010101",
+        "是多少"
+      ],
+      "confidence": {
+        "top1_doc_id": 409,
+        "top1_score": 28.783336152571565,
+        "top3_max_overlap": 4,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "\n–问题的描述\n–分享您的位置（Lynk & Co领克车主APP）\n–可以联系到您的手机号码\n注意！■未通过Lynk & Co领克授权而直接联系第三方自行救援所产生的任\n何费用，Lynk & Co领克将不予承担。为了保障您获得紧急道路救\n援服务的权利，请与Lynk & Co领克全国客户服务热线联系并",
+      "enhanced_top1_text": "\n–问题的描述\n–分享您的位置（Lynk & Co领克车主APP）\n–可以联系到您的手机号码\n注意！■未通过Lynk & Co领克授权而直接联系第三方自行救援所产生的任\n何费用，Lynk & Co领克将不予承担。为了保障您获得紧急道路救\n援服务的权利，请与Lynk & Co领克全国客户服务热线联系并"
+    },
+    {
+      "question_id": 3,
+      "question": "座椅加热功能怎么使用？",
+      "key_terms": [
+        "座椅加热功能",
+        "座椅加热"
+      ],
+      "expanded_queries": [
+        "座椅加热功能怎么使用？",
+        "座椅加热怎么使用？",
+        "加热座椅怎么使用？",
+        "座椅升温怎么使用？"
+      ],
+      "search_keywords": [
+        "座椅加热功能",
+        "座椅加热",
+        "加热座椅",
+        "座椅升温",
+        "怎么使用"
+      ],
+      "confidence": {
+        "top1_doc_id": 118,
+        "top1_score": 20.69456299224217,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "要调节的座椅功能按键（靠背、座椅\n位置等）。安全出行\n2 点击\n、\n等指示箭头，调节选择的座椅功能。前排座椅加热\n通过中央显示屏调节\n设计前排座椅加热功能的目的在于通过加热前排座椅，提高环境舒适\n度。您可以通过中央显示屏，设置驾驶员/副驾驶员侧座椅加热强度或关\n闭座椅加热功能。在中央显示屏中点击\n，",
+      "enhanced_top1_text": "要调节的座椅功能按键（靠背、座椅\n位置等）。安全出行\n2 点击\n、\n等指示箭头，调节选择的座椅功能。前排座椅加热\n通过中央显示屏调节\n设计前排座椅加热功能的目的在于通过加热前排座椅，提高环境舒适\n度。您可以通过中央显示屏，设置驾驶员/副驾驶员侧座椅加热强度或关\n闭座椅加热功能。在中央显示屏中点击\n，"
+    },
+    {
+      "question_id": 4,
+      "question": "自适应巡航系统怎么开启？",
+      "key_terms": [
+        "自适应巡航系统",
+        "自适应巡航"
+      ],
+      "expanded_queries": [
+        "自适应巡航系统怎么开启？",
+        "自适应巡航怎么开启？",
+        "ACC怎么开启？",
+        "自适应巡航控制怎么开启？"
+      ],
+      "search_keywords": [
+        "自适应巡航系统",
+        "自适应巡航",
+        "ACC",
+        "自适应巡航控制",
+        "定速巡航",
+        "怎么开"
+      ],
+      "confidence": {
+        "top1_doc_id": 205,
+        "top1_score": 4.990909576416016,
+        "top3_max_overlap": 3,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "时，则目标车辆呈红色。警告！■您有责任始终保持安全的距离和速度，并在必要时及时采取制动\n措施。说明！□ACC可以控制车辆加速和减速。车辆进行减速时，制动系统工\n作，可能会发出声音。这属于正常现象。□ACC控制车辆跟随前车行驶时，若与前车距离过近可能会触发前\n向碰撞减缓系统（CMSF）。启用自适应巡航",
+      "enhanced_top1_text": "时，则目标车辆呈红色。警告！■您有责任始终保持安全的距离和速度，并在必要时及时采取制动\n措施。说明！□ACC可以控制车辆加速和减速。车辆进行减速时，制动系统工\n作，可能会发出声音。这属于正常现象。□ACC控制车辆跟随前车行驶时，若与前车距离过近可能会触发前\n向碰撞减缓系统（CMSF）。启用自适应巡航"
+    },
+    {
+      "question_id": 5,
+      "question": "如何调节空调温度？",
+      "key_terms": [
+        "空调"
+      ],
+      "expanded_queries": [
+        "如何调节空调温度？",
+        "如何调节空调系统温度？",
+        "如何调节暖风温度？",
+        "如何调节制冷温度？"
+      ],
+      "search_keywords": [
+        "空调系统",
+        "空调",
+        "暖风",
+        "制冷",
+        "空调控制",
+        "如何调节"
+      ],
+      "confidence": {
+        "top1_doc_id": 306,
+        "top1_score": 4.721460342407227,
+        "top3_max_overlap": 3,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "2设置后视镜倾斜方式（两侧、主驾侧、副驾侧）。折叠/展开外后视镜\n1 将点火开关设置在I或以上挡位。2 同时按下L和R按键。3 松开按键。外后视镜会自动停在完全折叠的位置。4 再次同时按下L和R按键。5 后视镜会自动停在完全展开的位置。警告！■切勿在车外后视镜折叠的情况下驾驶车辆。这会减少后方视野而",
+      "enhanced_top1_text": "2设置后视镜倾斜方式（两侧、主驾侧、副驾侧）。折叠/展开外后视镜\n1 将点火开关设置在I或以上挡位。2 同时按下L和R按键。3 松开按键。外后视镜会自动停在完全折叠的位置。4 再次同时按下L和R按键。5 后视镜会自动停在完全展开的位置。警告！■切勿在车外后视镜折叠的情况下驾驶车辆。这会减少后方视野而"
+    },
+    {
+      "question_id": 6,
+      "question": "安全气囊在什么位置？",
+      "key_terms": [
+        "安全气囊",
+        "气囊"
+      ],
+      "expanded_queries": [
+        "安全气囊在什么位置？",
+        "气囊在什么位置？",
+        "SRS在什么位置？",
+        "SRS气囊在什么位置？"
+      ],
+      "search_keywords": [
+        "安全气囊",
+        "气囊",
+        "SRS",
+        "SRS气囊",
+        "在什么位置"
+      ],
+      "confidence": {
+        "top1_doc_id": 100,
+        "top1_score": 13.46394227412819,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "全气\n囊协同工作，如果您未使用或未正确使用安全带，安全气囊在碰撞事\n故中提供的保护作用会减小或失效。安全气囊控制模块监控各个装置运行状况，当安全气囊控制模块检测\n到碰撞事件发生时，控制气囊展开和安全带预紧。在碰撞过程中如果\n安全气囊展开，气囊会迅速充气而膨胀，在受到挤压后短时间内泄气\n收缩。安全气囊",
+      "enhanced_top1_text": "全气\n囊协同工作，如果您未使用或未正确使用安全带，安全气囊在碰撞事\n故中提供的保护作用会减小或失效。安全气囊控制模块监控各个装置运行状况，当安全气囊控制模块检测\n到碰撞事件发生时，控制气囊展开和安全带预紧。在碰撞过程中如果\n安全气囊展开，气囊会迅速充气而膨胀，在受到挤压后短时间内泄气\n收缩。安全气囊"
+    },
+    {
+      "question_id": 7,
+      "question": "儿童锁怎么设置？",
+      "key_terms": [
+        "儿童锁"
+      ],
+      "expanded_queries": [
+        "儿童锁怎么设置？",
+        "儿童安全锁怎么设置？",
+        "儿童门锁怎么设置？"
+      ],
+      "search_keywords": [
+        "儿童安全锁",
+        "儿童锁",
+        "儿童门锁",
+        "怎么设置"
+      ],
+      "confidence": {
+        "top1_doc_id": 127,
+        "top1_score": 14.972824017307397,
+        "top3_max_overlap": 1,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "！□对于右后门的儿童锁，逆时针转动钥匙90°，启用儿童锁。按相反方向转动相应控制器，可以停用儿童锁。儿童座椅固定装置\n儿童安全\n儿童乘车时，请务必时刻确保儿童乘坐安全。婴儿和儿童必须乘坐在适合其年龄和体型的儿童安全座椅中。儿童座椅警告标贴\n不得在受正面安全气囊保护（激活状态下）的座位上使用后向儿童约",
+      "enhanced_top1_text": "！□对于右后门的儿童锁，逆时针转动钥匙90°，启用儿童锁。按相反方向转动相应控制器，可以停用儿童锁。儿童座椅固定装置\n儿童安全\n儿童乘车时，请务必时刻确保儿童乘坐安全。婴儿和儿童必须乘坐在适合其年龄和体型的儿童安全座椅中。儿童座椅警告标贴\n不得在受正面安全气囊保护（激活状态下）的座位上使用后向儿童约"
+    },
+    {
+      "question_id": 8,
+      "question": "如何更换雨刮片？",
+      "key_terms": [
+        "雨刮片",
+        "雨刮"
+      ],
+      "expanded_queries": [
+        "如何更换雨刮片？",
+        "如何更换雨刮器？",
+        "如何更换雨刮？",
+        "如何更换雨刷？"
+      ],
+      "search_keywords": [
+        "雨刮器",
+        "雨刮",
+        "雨刷",
+        "雨刮片",
+        "刮水器"
+      ],
+      "confidence": {
+        "top1_doc_id": 381,
+        "top1_score": 23.251674525329562,
+        "top3_max_overlap": 3,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "，进入雨刮设置界面。01 点击开启前雨刮维修位置。前挡风玻璃雨刮片更换\n1 将雨刮片设置在维修位置。按压雨刮片卡扣。抽出雨刮片。保养和维护\n3 沿箭头方向安装新的雨刮片。注意！■选择维修位置前，请确保雨刮片未冻结在挡风玻璃上。■如果雨刮臂从维修位置被折起，离开了挡风玻璃，必须将其放回\n挡风玻璃上，才",
+      "enhanced_top1_text": "，进入雨刮设置界面。01 点击开启前雨刮维修位置。前挡风玻璃雨刮片更换\n1 将雨刮片设置在维修位置。按压雨刮片卡扣。抽出雨刮片。保养和维护\n3 沿箭头方向安装新的雨刮片。注意！■选择维修位置前，请确保雨刮片未冻结在挡风玻璃上。■如果雨刮臂从维修位置被折起，离开了挡风玻璃，必须将其放回\n挡风玻璃上，才"
+    },
+    {
+      "question_id": 9,
+      "question": "胎压监测系统怎么用？",
+      "key_terms": [
+        "胎压监测系统",
+        "胎压监测",
+        "胎压"
+      ],
+      "expanded_queries": [
+        "胎压监测系统怎么用？",
+        "胎压监测怎么用？",
+        "TPMS怎么用？",
+        "D-TPMS怎么用？"
+      ],
+      "search_keywords": [
+        "胎压监测系统",
+        "胎压监测",
+        "TPMS",
+        "D-TPMS",
+        "胎压",
+        "胎压系统",
+        "轮胎压力监测",
+        "怎么用"
+      ],
+      "confidence": {
+        "top1_doc_id": 54,
+        "top1_score": 17.680691699235783,
+        "top3_max_overlap": 5,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "的车辆配备主动式胎压监测系统（D-TPMS），该系统通过安装在\n各车轮气阀上的传感器，监测轮胎压力。仪表显示屏胎压监测显示界面\n您可以通过仪表显示屏查看轮胎状态。轮胎温度高、轮胎漏气、传感器电量低报警\n驾驶前的准备\n当轮胎温度高、轮胎漏气、传感器电量低报警激活时，对应报警轮胎\n开始闪烁，并伴有声音报",
+      "enhanced_top1_text": "的车辆配备主动式胎压监测系统（D-TPMS），该系统通过安装在\n各车轮气阀上的传感器，监测轮胎压力。仪表显示屏胎压监测显示界面\n您可以通过仪表显示屏查看轮胎状态。轮胎温度高、轮胎漏气、传感器电量低报警\n驾驶前的准备\n当轮胎温度高、轮胎漏气、传感器电量低报警激活时，对应报警轮胎\n开始闪烁，并伴有声音报"
+    },
+    {
+      "question_id": 10,
+      "question": "蓝牙怎么连接手机？",
+      "key_terms": [
+        "蓝牙"
+      ],
+      "expanded_queries": [
+        "蓝牙怎么连接手机？",
+        "蓝牙连接怎么连接手机？",
+        "蓝牙配对怎么连接手机？",
+        "Bluetooth怎么连接手机？"
+      ],
+      "search_keywords": [
+        "蓝牙连接",
+        "蓝牙",
+        "蓝牙配对",
+        "Bluetooth",
+        "蓝牙系统"
+      ],
+      "confidence": {
+        "top1_doc_id": 150,
+        "top1_score": 19.751961449005186,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "测到遥控钥匙的情况下，不踩下制动踏板。长\n按START/STOP按钮，从模式0 或I变换到模式II。大灯和雾灯均\n可使用，系统在几秒钟内完成自检，此模式下大多数电气设备均\n可使用。说明！□遥控钥匙和手机、发射机、无线电广播设备等无线装置放在一起\n可能会干扰点火模式进行切换。启动和驾驶\n通过手机APP",
+      "enhanced_top1_text": "测到遥控钥匙的情况下，不踩下制动踏板。长\n按START/STOP按钮，从模式0 或I变换到模式II。大灯和雾灯均\n可使用，系统在几秒钟内完成自检，此模式下大多数电气设备均\n可使用。说明！□遥控钥匙和手机、发射机、无线电广播设备等无线装置放在一起\n可能会干扰点火模式进行切换。启动和驾驶\n通过手机APP"
+    },
+    {
+      "question_id": 11,
+      "question": "HUD抬头显示怎么调节？",
+      "key_terms": [
+        "HUD抬头显示",
+        "抬头显示",
+        "HUD"
+      ],
+      "expanded_queries": [
+        "HUD抬头显示怎么调节？",
+        "抬头显示怎么调节？",
+        "HUD怎么调节？",
+        "平视显示怎么调节？"
+      ],
+      "search_keywords": [
+        "HUD抬头显示",
+        "抬头显示",
+        "HUD",
+        "平视显示",
+        "投影显示",
+        "怎么调节"
+      ],
+      "confidence": {
+        "top1_doc_id": 45,
+        "top1_score": 7.741854667663574,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "驾驶前的准备\n2 点击\n、\n等指示箭头，调节选择的座椅功能。警告！■车辆行驶时，请勿调节驾驶员座椅。■开车前，应正确调节驾驶员座椅，确保能正常操作制动踏板和加\n速踏板。在此前提下，座椅位置应尽量靠后，以确保乘坐舒适和\n操控方便。位置记忆功能\n位置记忆功能可以存储驾驶员座椅/外后视镜/抬头显示（HUD",
+      "enhanced_top1_text": "驾驶前的准备\n2 点击\n、\n等指示箭头，调节选择的座椅功能。警告！■车辆行驶时，请勿调节驾驶员座椅。■开车前，应正确调节驾驶员座椅，确保能正常操作制动踏板和加\n速踏板。在此前提下，座椅位置应尽量靠后，以确保乘坐舒适和\n操控方便。位置记忆功能\n位置记忆功能可以存储驾驶员座椅/外后视镜/抬头显示（HUD"
+    },
+    {
+      "question_id": 12,
+      "question": "后备箱怎么电动打开？",
+      "key_terms": [
+        "后备箱"
+      ],
+      "expanded_queries": [
+        "后备箱怎么电动打开？",
+        "电动尾门怎么电动打开？",
+        "尾门怎么电动打开？",
+        "后舱门怎么电动打开？"
+      ],
+      "search_keywords": [
+        "电动尾门",
+        "尾门",
+        "后备箱",
+        "后舱门",
+        "行李箱",
+        "后备厢"
+      ],
+      "confidence": {
+        "top1_doc_id": 18,
+        "top1_score": 12.523505763388442,
+        "top3_max_overlap": 1,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 1,
+      "enhanced_max_relevance": 1,
+      "original_has_relevant": false,
+      "enhanced_has_relevant": false,
+      "improved": false,
+      "original_top1_text": "。关闭：推动手套箱中部直到卡合到位，手套箱灯随之熄灭。警告！■车辆行驶过程中，手套箱应处于关闭状态。前排中央扶手打开/关闭\n打开：按照指示拉起扶手。关闭：按下扶手，直至其接合到位。注意！■当扶手关闭时，您可以将其前后调整到合适的位置。装载货物\n前排储物空间\n■遮阳板上的卡片/票据夹。■手套箱。■车门",
+      "enhanced_top1_text": "。关闭：推动手套箱中部直到卡合到位，手套箱灯随之熄灭。警告！■车辆行驶过程中，手套箱应处于关闭状态。前排中央扶手打开/关闭\n打开：按照指示拉起扶手。关闭：按下扶手，直至其接合到位。注意！■当扶手关闭时，您可以将其前后调整到合适的位置。装载货物\n前排储物空间\n■遮阳板上的卡片/票据夹。■手套箱。■车门"
+    },
+    {
+      "question_id": 13,
+      "question": "无钥匙进入系统怎么用？",
+      "key_terms": [
+        "无钥匙进入系统",
+        "无钥匙进入"
+      ],
+      "expanded_queries": [
+        "无钥匙进入系统怎么用？",
+        "无钥匙进入怎么用？",
+        "智能钥匙怎么用？",
+        "感应进入怎么用？"
+      ],
+      "search_keywords": [
+        "无钥匙进入系统",
+        "无钥匙进入",
+        "智能钥匙",
+        "感应进入",
+        "无钥匙开门",
+        "怎么用"
+      ],
+      "confidence": {
+        "top1_doc_id": 35,
+        "top1_score": 4.524670600891113,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "的环\n境。□车辆周围存在无线设备，如发射机或无线电广播设备。□遥控钥匙接触金属材料或被金属材料覆盖。□钥匙靠近计算机、手机、无线鼠标等存在干扰的设备。□钥匙电量低。当遥控钥匙功能受影响而失效时，可通过其他方式解锁/闭锁车\n辆，如无钥匙进入系统或机械钥匙等。说明！□您可以联系Lynk & Co领克中心",
+      "enhanced_top1_text": "的环\n境。□车辆周围存在无线设备，如发射机或无线电广播设备。□遥控钥匙接触金属材料或被金属材料覆盖。□钥匙靠近计算机、手机、无线鼠标等存在干扰的设备。□钥匙电量低。当遥控钥匙功能受影响而失效时，可通过其他方式解锁/闭锁车\n辆，如无钥匙进入系统或机械钥匙等。说明！□您可以联系Lynk & Co领克中心"
+    },
+    {
+      "question_id": 14,
+      "question": "防冻液怎么检查？",
+      "key_terms": [
+        "防冻液"
+      ],
+      "expanded_queries": [
+        "防冻液怎么检查？",
+        "冷却液怎么检查？",
+        "水箱液怎么检查？",
+        "防冻冷却液怎么检查？"
+      ],
+      "search_keywords": [
+        "冷却液",
+        "防冻液",
+        "水箱液",
+        "防冻冷却液",
+        "怎么检查"
+      ],
+      "confidence": {
+        "top1_doc_id": 379,
+        "top1_score": 18.426854966815185,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "生泄漏，请尽快联系Lynk & Co领克中心进行检查。■请勿在发动机未完全冷却前打开冷却液膨胀罐盖。保养和维护\n冷却液膨胀罐位置\n冷却液液位高度位置\n请不定期地检查冷却液液位，并且应在发动机处于冷态时进行检查，\n以确保液位在MIN（最低）和MAX（最高）标记之间。请参见用户手册保养项目规定的间隔时间",
+      "enhanced_top1_text": "生泄漏，请尽快联系Lynk & Co领克中心进行检查。■请勿在发动机未完全冷却前打开冷却液膨胀罐盖。保养和维护\n冷却液膨胀罐位置\n冷却液液位高度位置\n请不定期地检查冷却液液位，并且应在发动机处于冷态时进行检查，\n以确保液位在MIN（最低）和MAX（最高）标记之间。请参见用户手册保养项目规定的间隔时间"
+    },
+    {
+      "question_id": 15,
+      "question": "OTA升级怎么操作？",
+      "key_terms": [
+        "OTA升级",
+        "OTA"
+      ],
+      "expanded_queries": [
+        "OTA升级怎么操作？",
+        "OTA远程升级怎么操作？",
+        "OTA怎么操作？",
+        "远程升级怎么操作？"
+      ],
+      "search_keywords": [
+        "OTA远程升级",
+        "OTA",
+        "OTA升级",
+        "远程升级",
+        "空中升级",
+        "在线升级",
+        "怎么操作"
+      ],
+      "confidence": {
+        "top1_doc_id": 400,
+        "top1_score": 4.756138801574707,
+        "top3_max_overlap": 3,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": ")\n12个月\n(a)：如果驾驶条件恶劣，推荐的保养间隔是常规驾驶条件下规定的时\n间和里程间隔的一半。例如，如果在山区或潮湿地区驾驶车辆，应每\n年更换一次制动液。特别恶劣的行驶条件\n这类因素包括但不限于：\n■\n经常短途行驶。■\n在多尘或多沙地区行驶。■\n行驶时，频繁制动。■\n在盐碱路上行驶。■\n在山区",
+      "enhanced_top1_text": ")\n12个月\n(a)：如果驾驶条件恶劣，推荐的保养间隔是常规驾驶条件下规定的时\n间和里程间隔的一半。例如，如果在山区或潮湿地区驾驶车辆，应每\n年更换一次制动液。特别恶劣的行驶条件\n这类因素包括但不限于：\n■\n经常短途行驶。■\n在多尘或多沙地区行驶。■\n行驶时，频繁制动。■\n在盐碱路上行驶。■\n在山区"
+    },
+    {
+      "question_id": 16,
+      "question": "如何设置尾门开启角度？",
+      "key_terms": [
+        "尾门"
+      ],
+      "expanded_queries": [
+        "如何设置尾门开启角度？",
+        "如何设置电动尾门开启角度？",
+        "如何设置后备箱开启角度？",
+        "如何设置后舱门开启角度？"
+      ],
+      "search_keywords": [
+        "电动尾门",
+        "尾门",
+        "后备箱",
+        "后舱门",
+        "行李箱",
+        "后备厢",
+        "如何设置"
+      ],
+      "confidence": {
+        "top1_doc_id": 29,
+        "top1_score": 23.617673506406202,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "作尾门时，切勿以任何形式妨碍尾门动作。■严禁使用身体任何部位或其他物品测试尾门防夹或防撞保护功\n能。设置尾门开启角度\n您可以通过以下方法设置电动尾门的开启角度，便于在低矮的场景下\n使用（如：低矮的屋顶等）：\n通过尾门关闭按键设置\n1 尾门开启状态下，手动调整尾门至所需位置高度。2 长按尾门下边缘的\n",
+      "enhanced_top1_text": "作尾门时，切勿以任何形式妨碍尾门动作。■严禁使用身体任何部位或其他物品测试尾门防夹或防撞保护功\n能。设置尾门开启角度\n您可以通过以下方法设置电动尾门的开启角度，便于在低矮的场景下\n使用（如：低矮的屋顶等）：\n通过尾门关闭按键设置\n1 尾门开启状态下，手动调整尾门至所需位置高度。2 长按尾门下边缘的\n"
+    },
+    {
+      "question_id": 17,
+      "question": "自动驻车系统怎么用？",
+      "key_terms": [
+        "自动驻车系统",
+        "自动驻车"
+      ],
+      "expanded_queries": [
+        "自动驻车系统怎么用？",
+        "自动驻车怎么用？",
+        "AUTO HOLD怎么用？",
+        "自动泊车制动怎么用？"
+      ],
+      "search_keywords": [
+        "自动驻车系统",
+        "自动驻车",
+        "AUTO HOLD",
+        "自动泊车制动",
+        "怎么用"
+      ],
+      "confidence": {
+        "top1_doc_id": 154,
+        "top1_score": 5.040651321411133,
+        "top3_max_overlap": 0,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "车辆前请检查制动踏板是否可以踩到底。■请检查周围环境是否满足车辆启动的条件，若不满足切勿启动车\n辆。■如果发动机还没有达到工作温度，请避免发动机的高转速和全油\n门，否则可能会损坏发动机。■车辆行驶时，切勿将遥控钥匙带出车辆或使用START/STOP按\n钮，这样可能会导致发动机熄火。车辆熄火\n1 确认",
+      "enhanced_top1_text": "车辆前请检查制动踏板是否可以踩到底。■请检查周围环境是否满足车辆启动的条件，若不满足切勿启动车\n辆。■如果发动机还没有达到工作温度，请避免发动机的高转速和全油\n门，否则可能会损坏发动机。■车辆行驶时，切勿将遥控钥匙带出车辆或使用START/STOP按\n钮，这样可能会导致发动机熄火。车辆熄火\n1 确认"
+    },
+    {
+      "question_id": 18,
+      "question": "全景天窗怎么打开？",
+      "key_terms": [
+        "全景天窗",
+        "天窗"
+      ],
+      "expanded_queries": [
+        "全景天窗怎么打开？",
+        "天窗怎么打开？",
+        "遮阳帘怎么打开？",
+        "天窗系统怎么打开？"
+      ],
+      "search_keywords": [
+        "全景天窗",
+        "天窗",
+        "遮阳帘",
+        "天窗系统",
+        "怎么打开"
+      ],
+      "confidence": {
+        "top1_doc_id": 113,
+        "top1_score": 18.635262771841152,
+        "top3_max_overlap": 3,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "打开。起翘全景天窗\n向上按下控制按钮后边缘，天窗向上起翘。向下/前拨动控制按钮后边缘，天窗起翘关闭。如果全景天窗和遮阳帘处于完全关闭状态，向上按下控制按钮后边\n缘，全景天窗玻璃的后边缘会打开一定位置，同时遮阳帘也会打开一\n定位置。如果全景天窗处于打开状态，向上按下控制按钮后边缘，全景天窗将\n直接从打",
+      "enhanced_top1_text": "打开。起翘全景天窗\n向上按下控制按钮后边缘，天窗向上起翘。向下/前拨动控制按钮后边缘，天窗起翘关闭。如果全景天窗和遮阳帘处于完全关闭状态，向上按下控制按钮后边\n缘，全景天窗玻璃的后边缘会打开一定位置，同时遮阳帘也会打开一\n定位置。如果全景天窗处于打开状态，向上按下控制按钮后边缘，全景天窗将\n直接从打"
+    },
+    {
+      "question_id": 19,
+      "question": "氛围灯怎么设置？",
+      "key_terms": [
+        "氛围灯"
+      ],
+      "expanded_queries": [
+        "氛围灯怎么设置？",
+        "车内氛围灯怎么设置？",
+        "车内氛围怎么设置？",
+        "环境灯怎么设置？"
+      ],
+      "search_keywords": [
+        "车内氛围灯",
+        "氛围灯",
+        "车内氛围",
+        "环境灯",
+        "氛围照明",
+        "怎么设置"
+      ],
+      "confidence": {
+        "top1_doc_id": 89,
+        "top1_score": 17.14992993107434,
+        "top3_max_overlap": 3,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "仪表和灯光\n设置车内氛围灯\n氛围灯用于确保驾驶过程中车内光线不会太暗，同时也可营造愉快的\n驾驶环境。设置车内氛围灯\n在中央显示屏中点击\n-座舱体验-氛围灯，进入氛围灯设置界面。01 点击开启/关闭氛围灯功能。02点击开启/关闭氛围灯模式。仪表和灯光\n03设置氛围灯模式。04设置氛围灯效果。05设置车",
+      "enhanced_top1_text": "仪表和灯光\n设置车内氛围灯\n氛围灯用于确保驾驶过程中车内光线不会太暗，同时也可营造愉快的\n驾驶环境。设置车内氛围灯\n在中央显示屏中点击\n-座舱体验-氛围灯，进入氛围灯设置界面。01 点击开启/关闭氛围灯功能。02点击开启/关闭氛围灯模式。仪表和灯光\n03设置氛围灯模式。04设置氛围灯效果。05设置车"
+    },
+    {
+      "question_id": 20,
+      "question": "保养周期是多少公里？",
+      "key_terms": [
+        "保养周期",
+        "保养"
+      ],
+      "expanded_queries": [
+        "保养周期是多少公里？",
+        "车辆保养是多少公里？",
+        "保养是多少公里？",
+        "维护是多少公里？"
+      ],
+      "search_keywords": [
+        "车辆保养",
+        "保养",
+        "维护",
+        "保养周期",
+        "保养项目",
+        "保养服务",
+        "是多少"
+      ],
+      "confidence": {
+        "top1_doc_id": 399,
+        "top1_score": 6.676743507385254,
+        "top3_max_overlap": 4,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "举了您的爱车所需的常规保养项目。此外，您的维修技师可能\n会根据车辆的检查情况推荐额外的必要保养项目。车辆系统\n保养项目\n常规保养\n发动机\n更换发动机机油和机油滤芯(a)\n15,000公里/12\n个月\n更换空气滤芯(a)\n20,000 公里\n更换火花塞\n40,000 公里\n更换正时皮带\n100,000",
+      "enhanced_top1_text": "举了您的爱车所需的常规保养项目。此外，您的维修技师可能\n会根据车辆的检查情况推荐额外的必要保养项目。车辆系统\n保养项目\n常规保养\n发动机\n更换发动机机油和机油滤芯(a)\n15,000公里/12\n个月\n更换空气滤芯(a)\n20,000 公里\n更换火花塞\n40,000 公里\n更换正时皮带\n100,000"
+    },
+    {
+      "question_id": 21,
+      "question": "车辆怎么启动？",
+      "key_terms": [
+        "启动"
+      ],
+      "expanded_queries": [
+        "车辆怎么启动？",
+        "车辆怎么车辆启动？",
+        "车辆怎么点火？",
+        "车辆怎么启动车辆？"
+      ],
+      "search_keywords": [
+        "车辆启动",
+        "启动",
+        "点火",
+        "启动车辆",
+        "发动机启动",
+        "车辆点火"
+      ],
+      "confidence": {
+        "top1_doc_id": 154,
+        "top1_score": 2.100788116455078,
+        "top3_max_overlap": 3,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "车辆前请检查制动踏板是否可以踩到底。■请检查周围环境是否满足车辆启动的条件，若不满足切勿启动车\n辆。■如果发动机还没有达到工作温度，请避免发动机的高转速和全油\n门，否则可能会损坏发动机。■车辆行驶时，切勿将遥控钥匙带出车辆或使用START/STOP按\n钮，这样可能会导致发动机熄火。车辆熄火\n1 确认",
+      "enhanced_top1_text": "车辆前请检查制动踏板是否可以踩到底。■请检查周围环境是否满足车辆启动的条件，若不满足切勿启动车\n辆。■如果发动机还没有达到工作温度，请避免发动机的高转速和全油\n门，否则可能会损坏发动机。■车辆行驶时，切勿将遥控钥匙带出车辆或使用START/STOP按\n钮，这样可能会导致发动机熄火。车辆熄火\n1 确认"
+    },
+    {
+      "question_id": 22,
+      "question": "如何切换驾驶模式？",
+      "key_terms": [
+        "驾驶模式"
+      ],
+      "expanded_queries": [
+        "如何切换驾驶模式？",
+        "如何切换行车模式？",
+        "如何切换驾驶选择？",
+        "如何切换模式切换？"
+      ],
+      "search_keywords": [
+        "驾驶模式",
+        "行车模式",
+        "驾驶选择",
+        "模式切换"
+      ],
+      "confidence": {
+        "top1_doc_id": 158,
+        "top1_score": 14.957310309369003,
+        "top3_max_overlap": 1,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "默认模式。切换到该模式时，车辆可以依据\n您的驾驶习惯智能切换驱动方式，为您提供较为舒适的驾乘感\n受。■运动模式：切换到该模式时，发动机更容易启动，车辆可以及时\n响应驾驶员动力需求，拥有更好的运动特性。说明！□驾驶模式不等同于驱动方式，选择纯电模式后，当车辆在爬坡或\n需要加速或需深踩油门踏板时，发动机",
+      "enhanced_top1_text": "默认模式。切换到该模式时，车辆可以依据\n您的驾驶习惯智能切换驱动方式，为您提供较为舒适的驾乘感\n受。■运动模式：切换到该模式时，发动机更容易启动，车辆可以及时\n响应驾驶员动力需求，拥有更好的运动特性。说明！□驾驶模式不等同于驱动方式，选择纯电模式后，当车辆在爬坡或\n需要加速或需深踩油门踏板时，发动机"
+    },
+    {
+      "question_id": 23,
+      "question": "能量回收系统怎么设置？",
+      "key_terms": [
+        "能量回收系统",
+        "能量回收"
+      ],
+      "expanded_queries": [
+        "能量回收系统怎么设置？",
+        "能量回收怎么设置？",
+        "动能回收怎么设置？",
+        "制动能量回收怎么设置？"
+      ],
+      "search_keywords": [
+        "能量回收系统",
+        "能量回收",
+        "动能回收",
+        "制动能量回收",
+        "怎么设置"
+      ],
+      "confidence": {
+        "top1_doc_id": 164,
+        "top1_score": 4.412908554077148,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "表示正在进行能量回收，动力电\n池正在充电。02能量回收等级：该图标表示当前选择的能量回收等级。说明！□能量回收的多少取决于当前动力电池状态、设置的能量回收等级\n及车速等因素。□车身稳定控制系统（ESP）和防抱死制动系统（ABS）触发时制动\n能量回收系统不工作。通过换挡杆设置能量回收等级\n可以通过向右",
+      "enhanced_top1_text": "表示正在进行能量回收，动力电\n池正在充电。02能量回收等级：该图标表示当前选择的能量回收等级。说明！□能量回收的多少取决于当前动力电池状态、设置的能量回收等级\n及车速等因素。□车身稳定控制系统（ESP）和防抱死制动系统（ABS）触发时制动\n能量回收系统不工作。通过换挡杆设置能量回收等级\n可以通过向右"
+    },
+    {
+      "question_id": 24,
+      "question": "坡道辅助系统怎么用？",
+      "key_terms": [
+        "坡道辅助系统",
+        "坡道辅助"
+      ],
+      "expanded_queries": [
+        "坡道辅助系统怎么用？",
+        "坡道辅助怎么用？",
+        "HHC怎么用？",
+        "上坡辅助怎么用？"
+      ],
+      "search_keywords": [
+        "坡道辅助系统",
+        "坡道辅助",
+        "HHC",
+        "上坡辅助",
+        "坡起辅助",
+        "上坡起步辅助",
+        "怎么用"
+      ],
+      "confidence": {
+        "top1_doc_id": 175,
+        "top1_score": 16.21587313245341,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "Auto Hold）时，该指示灯点亮。启动和驾驶\n启用电子驻车制动（EPB）后，该警告灯长亮。注意！■在自动洗车、拖车等场景下，请关闭自动驻车功能。坡道辅助系统\n坡道辅助系统可帮助您在坡道起步时，防止车辆向后移动。松开制动\n踏板后，坡道辅助系统将在短时间内保持车辆在坡道上处于静止状态\n（约2 秒）。",
+      "enhanced_top1_text": "Auto Hold）时，该指示灯点亮。启动和驾驶\n启用电子驻车制动（EPB）后，该警告灯长亮。注意！■在自动洗车、拖车等场景下，请关闭自动驻车功能。坡道辅助系统\n坡道辅助系统可帮助您在坡道起步时，防止车辆向后移动。松开制动\n踏板后，坡道辅助系统将在短时间内保持车辆在坡道上处于静止状态\n（约2 秒）。"
+    },
+    {
+      "question_id": 25,
+      "question": "陡坡缓降系统怎么开启？",
+      "key_terms": [
+        "陡坡缓降系统",
+        "陡坡缓降"
+      ],
+      "expanded_queries": [
+        "陡坡缓降系统怎么开启？",
+        "陡坡缓降怎么开启？",
+        "HDC怎么开启？",
+        "下坡辅助怎么开启？"
+      ],
+      "search_keywords": [
+        "陡坡缓降系统",
+        "陡坡缓降",
+        "HDC",
+        "下坡辅助",
+        "下坡控制",
+        "怎么开"
+      ],
+      "confidence": {
+        "top1_doc_id": 176,
+        "top1_score": 26.30608775370415,
+        "top3_max_overlap": 3,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "负荷情况或全部路况下的车辆从陡坡上向后滑动。■坡道起步时，禁止同时踩下制动踏板及加速踏板超过5 秒。陡坡缓降系统\n陡坡缓降系统（HDC）可以在车辆下坡时，主动对车辆进行控制，确\n保驾驶员能够匀速安全地驶下陡坡。警告！■HDC是一种辅助系统，并不能处理所有情况或路况，驾驶员始终\n有责任安全地驾驶车辆。",
+      "enhanced_top1_text": "负荷情况或全部路况下的车辆从陡坡上向后滑动。■坡道起步时，禁止同时踩下制动踏板及加速踏板超过5 秒。陡坡缓降系统\n陡坡缓降系统（HDC）可以在车辆下坡时，主动对车辆进行控制，确\n保驾驶员能够匀速安全地驶下陡坡。警告！■HDC是一种辅助系统，并不能处理所有情况或路况，驾驶员始终\n有责任安全地驾驶车辆。"
+    },
+    {
+      "question_id": 26,
+      "question": "倒车影像怎么使用？",
+      "key_terms": [
+        "倒车影像"
+      ],
+      "expanded_queries": [
+        "倒车影像怎么使用？",
+        "后视影像怎么使用？",
+        "倒车监视怎么使用？",
+        "倒车摄像头怎么使用？"
+      ],
+      "search_keywords": [
+        "倒车影像",
+        "后视影像",
+        "倒车监视",
+        "倒车摄像头",
+        "后视摄像头",
+        "倒车画面",
+        "怎么使用"
+      ],
+      "confidence": {
+        "top1_doc_id": 286,
+        "top1_score": 13.649868887471591,
+        "top3_max_overlap": 0,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 1,
+      "enhanced_max_relevance": 1,
+      "original_has_relevant": false,
+      "enhanced_has_relevant": false,
+      "improved": false,
+      "original_top1_text": "感器章节。360°全景影像\n360°全景影像通过4个摄像头拍摄车辆四周的情况，显示在中央显示\n屏上。您可以通过以下方式开启360°全景影像：\n■点击中央显示屏导航栏上的\n图标。■在中央显示屏中先点击\n图标，然后再点击360°全景图标。■通过语音助手启用。■在自动泊车界面点击\n图标。■车辆处于静止状态",
+      "enhanced_top1_text": "感器章节。360°全景影像\n360°全景影像通过4个摄像头拍摄车辆四周的情况，显示在中央显示\n屏上。您可以通过以下方式开启360°全景影像：\n■点击中央显示屏导航栏上的\n图标。■在中央显示屏中先点击\n图标，然后再点击360°全景图标。■通过语音助手启用。■在自动泊车界面点击\n图标。■车辆处于静止状态"
+    },
+    {
+      "question_id": 27,
+      "question": "360全景影像怎么打开？",
+      "key_terms": [
+        "360全景影像",
+        "360全景",
+        "全景影像"
+      ],
+      "expanded_queries": [
+        "360全景影像怎么打开？",
+        "360°全景影像怎么打开？",
+        "全景影像怎么打开？",
+        "360全景怎么打开？"
+      ],
+      "search_keywords": [
+        "360°全景影像",
+        "全景影像",
+        "360全景",
+        "360度影像",
+        "360影像",
+        "全景监控",
+        "全景摄像头",
+        "360全景影像",
+        "怎么打开"
+      ],
+      "confidence": {
+        "top1_doc_id": 286,
+        "top1_score": 6.288097381591797,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "感器章节。360°全景影像\n360°全景影像通过4个摄像头拍摄车辆四周的情况，显示在中央显示\n屏上。您可以通过以下方式开启360°全景影像：\n■点击中央显示屏导航栏上的\n图标。■在中央显示屏中先点击\n图标，然后再点击360°全景图标。■通过语音助手启用。■在自动泊车界面点击\n图标。■车辆处于静止状态",
+      "enhanced_top1_text": "感器章节。360°全景影像\n360°全景影像通过4个摄像头拍摄车辆四周的情况，显示在中央显示\n屏上。您可以通过以下方式开启360°全景影像：\n■点击中央显示屏导航栏上的\n图标。■在中央显示屏中先点击\n图标，然后再点击360°全景图标。■通过语音助手启用。■在自动泊车界面点击\n图标。■车辆处于静止状态"
+    },
+    {
+      "question_id": 28,
+      "question": "自动泊车怎么操作？",
+      "key_terms": [
+        "自动泊车"
+      ],
+      "expanded_queries": [
+        "自动泊车怎么操作？",
+        "泊车辅助系统怎么操作？",
+        "泊车辅助怎么操作？",
+        "APA怎么操作？"
+      ],
+      "search_keywords": [
+        "泊车辅助系统",
+        "泊车辅助",
+        "自动泊车",
+        "APA",
+        "泊车系统",
+        "智能泊车",
+        "怎么操作"
+      ],
+      "confidence": {
+        "top1_doc_id": 378,
+        "top1_score": 4.032025337219238,
+        "top3_max_overlap": 1,
+        "is_magnet_doc": true,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却",
+      "enhanced_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却"
+    },
+    {
+      "question_id": 29,
+      "question": "方向盘加热怎么开启？",
+      "key_terms": [
+        "方向盘加热"
+      ],
+      "expanded_queries": [
+        "方向盘加热怎么开启？",
+        "方向盘加热功能怎么开启？",
+        "方向盘升温怎么开启？"
+      ],
+      "search_keywords": [
+        "方向盘加热功能",
+        "方向盘加热",
+        "方向盘升温",
+        "怎么开"
+      ],
+      "confidence": {
+        "top1_doc_id": 124,
+        "top1_score": 5.873729705810547,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "后排头枕\n1 将头枕杆对准座椅安装孔。2 按压锁止按钮并按下头枕。3 适当调整头枕，确保其锁止到位。方向盘加热\n寒冷天气下启用方向盘加热功能，方向盘会逐渐加热到舒适温度，提\n高驾驶环境舒适度。在中央显示屏唤起空调控制界面。安全出行\n01 点击按键，设置方向盘加热强度及开关控制。方向盘加热强度分三级调",
+      "enhanced_top1_text": "后排头枕\n1 将头枕杆对准座椅安装孔。2 按压锁止按钮并按下头枕。3 适当调整头枕，确保其锁止到位。方向盘加热\n寒冷天气下启用方向盘加热功能，方向盘会逐渐加热到舒适温度，提\n高驾驶环境舒适度。在中央显示屏唤起空调控制界面。安全出行\n01 点击按键，设置方向盘加热强度及开关控制。方向盘加热强度分三级调"
+    },
+    {
+      "question_id": 30,
+      "question": "座椅通风怎么使用？",
+      "key_terms": [
+        "座椅通风"
+      ],
+      "expanded_queries": [
+        "座椅通风怎么使用？",
+        "座椅通风功能怎么使用？",
+        "通风座椅怎么使用？",
+        "座椅散热怎么使用？"
+      ],
+      "search_keywords": [
+        "座椅通风功能",
+        "座椅通风",
+        "通风座椅",
+        "座椅散热",
+        "怎么使用"
+      ],
+      "confidence": {
+        "top1_doc_id": 119,
+        "top1_score": 12.817623175099008,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "车上的乘客（例如：病人、残疾人、无身体知觉的人\n等）身体无法感知座椅温度，请勿使用前排座椅加热功能。使用Lynk & Co App打开/关闭前排座椅加热\n打开/关闭前排座椅加热图标：登录Lynk & Co App，按下\n该图标可以打开/关闭前排座椅加热。设置前排座椅加热时间\n在中央显示屏中唤起空调控",
+      "enhanced_top1_text": "车上的乘客（例如：病人、残疾人、无身体知觉的人\n等）身体无法感知座椅温度，请勿使用前排座椅加热功能。使用Lynk & Co App打开/关闭前排座椅加热\n打开/关闭前排座椅加热图标：登录Lynk & Co App，按下\n该图标可以打开/关闭前排座椅加热。设置前排座椅加热时间\n在中央显示屏中唤起空调控"
+    },
+    {
+      "question_id": 31,
+      "question": "如何检查机油？",
+      "key_terms": [
+        "机油"
+      ],
+      "expanded_queries": [
+        "如何检查机油？",
+        "如何检查发动机机油？",
+        "如何检查发动机油？",
+        "如何检查润滑油？"
+      ],
+      "search_keywords": [
+        "发动机机油",
+        "机油",
+        "发动机油",
+        "润滑油",
+        "机油检查",
+        "如何检查"
+      ],
+      "confidence": {
+        "top1_doc_id": 375,
+        "top1_score": 11.739622514319478,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "盖图示位置，双手向下按压直至上锁，关闭\n前机舱盖。3 轻抬机舱盖前边缘，检查确保其已完全关闭。警告！■关闭前机舱盖前，请确保前机舱盖关闭区域无障碍物，且发动机\n舱内未遗留手套、抹布或其他任何易燃物。■驾车前，确保前机舱盖完全关闭锁止。注意！■请勿单手或猛力关闭前机舱盖。■请勿按压前机舱盖前部边缘或让",
+      "enhanced_top1_text": "盖图示位置，双手向下按压直至上锁，关闭\n前机舱盖。3 轻抬机舱盖前边缘，检查确保其已完全关闭。警告！■关闭前机舱盖前，请确保前机舱盖关闭区域无障碍物，且发动机\n舱内未遗留手套、抹布或其他任何易燃物。■驾车前，确保前机舱盖完全关闭锁止。注意！■请勿单手或猛力关闭前机舱盖。■请勿按压前机舱盖前部边缘或让"
+    },
+    {
+      "question_id": 32,
+      "question": "制动液多久更换？",
+      "key_terms": [
+        "制动液"
+      ],
+      "expanded_queries": [
+        "制动液多久更换？",
+        "刹车油多久更换？",
+        "刹车液多久更换？",
+        "制动液检查多久更换？"
+      ],
+      "search_keywords": [
+        "制动液",
+        "刹车油",
+        "刹车液",
+        "制动液检查"
+      ],
+      "confidence": {
+        "top1_doc_id": 167,
+        "top1_score": 11.610138653938911,
+        "top3_max_overlap": 1,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "低车辆行驶\n速度。当刹车片将达到最小安全厚度时，车辆制动或惯性滑行时可能会发出\n持续的高频尖锐噪声。请检刹车片并联系Lynk & Co领克中心进行更\n换。警告！■刹车片到达磨损极限之后，制动性能会大幅度降低，因此尽快更\n换刹车片。功能状态说明\n制动液液位低、制动液位传感器故障、电子制动力分配功\n能故",
+      "enhanced_top1_text": "低车辆行驶\n速度。当刹车片将达到最小安全厚度时，车辆制动或惯性滑行时可能会发出\n持续的高频尖锐噪声。请检刹车片并联系Lynk & Co领克中心进行更\n换。警告！■刹车片到达磨损极限之后，制动性能会大幅度降低，因此尽快更\n换刹车片。功能状态说明\n制动液液位低、制动液位传感器故障、电子制动力分配功\n能故"
+    },
+    {
+      "question_id": 33,
+      "question": "冷却液怎么检查？",
+      "key_terms": [
+        "冷却液"
+      ],
+      "expanded_queries": [
+        "冷却液怎么检查？",
+        "防冻液怎么检查？",
+        "水箱液怎么检查？",
+        "防冻冷却液怎么检查？"
+      ],
+      "search_keywords": [
+        "冷却液",
+        "防冻液",
+        "水箱液",
+        "防冻冷却液",
+        "怎么检查"
+      ],
+      "confidence": {
+        "top1_doc_id": 378,
+        "top1_score": 2.812682628631592,
+        "top3_max_overlap": 1,
+        "is_magnet_doc": true,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却",
+      "enhanced_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却"
+    },
+    {
+      "question_id": 34,
+      "question": "保险丝在哪里？",
+      "key_terms": [
+        "保险丝"
+      ],
+      "expanded_queries": [
+        "保险丝在哪里？",
+        "熔断器在哪里？",
+        "保险丝盒在哪里？",
+        "电路保险在哪里？"
+      ],
+      "search_keywords": [
+        "保险丝",
+        "熔断器",
+        "保险丝盒",
+        "电路保险",
+        "在哪"
+      ],
+      "confidence": {
+        "top1_doc_id": 373,
+        "top1_score": 14.268658329721251,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "驶。■请避免以固定的车速或发动机转速长时间行驶。更换保险丝\n保险丝位置\n01 发动机舱内的保险丝盒。02驾驶员座椅下方的保险丝盒。注意！■保险丝用于保护车内的电气部件和电路，避免电路短路或过载。如果保险丝熔断，受其保护的部件和系统将不能正常工作。防止\n保险丝盒受污染和受潮，否则可能损坏电气部件或系统",
+      "enhanced_top1_text": "驶。■请避免以固定的车速或发动机转速长时间行驶。更换保险丝\n保险丝位置\n01 发动机舱内的保险丝盒。02驾驶员座椅下方的保险丝盒。注意！■保险丝用于保护车内的电气部件和电路，避免电路短路或过载。如果保险丝熔断，受其保护的部件和系统将不能正常工作。防止\n保险丝盒受污染和受潮，否则可能损坏电气部件或系统"
+    },
+    {
+      "question_id": 35,
+      "question": "如何更换保险丝？",
+      "key_terms": [
+        "保险丝"
+      ],
+      "expanded_queries": [
+        "如何更换保险丝？",
+        "如何更换熔断器？",
+        "如何更换保险丝盒？",
+        "如何更换电路保险？"
+      ],
+      "search_keywords": [
+        "保险丝",
+        "熔断器",
+        "保险丝盒",
+        "电路保险"
+      ],
+      "confidence": {
+        "top1_doc_id": 399,
+        "top1_score": 4.547074317932129,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "举了您的爱车所需的常规保养项目。此外，您的维修技师可能\n会根据车辆的检查情况推荐额外的必要保养项目。车辆系统\n保养项目\n常规保养\n发动机\n更换发动机机油和机油滤芯(a)\n15,000公里/12\n个月\n更换空气滤芯(a)\n20,000 公里\n更换火花塞\n40,000 公里\n更换正时皮带\n100,000",
+      "enhanced_top1_text": "举了您的爱车所需的常规保养项目。此外，您的维修技师可能\n会根据车辆的检查情况推荐额外的必要保养项目。车辆系统\n保养项目\n常规保养\n发动机\n更换发动机机油和机油滤芯(a)\n15,000公里/12\n个月\n更换空气滤芯(a)\n20,000 公里\n更换火花塞\n40,000 公里\n更换正时皮带\n100,000"
+    },
+    {
+      "question_id": 36,
+      "question": "遥控钥匙电池怎么换？",
+      "key_terms": [
+        "遥控钥匙",
+        "电池"
+      ],
+      "expanded_queries": [
+        "遥控钥匙电池怎么换？",
+        "智能遥控钥匙电池怎么换？",
+        "智能钥匙电池怎么换？",
+        "车钥匙电池怎么换？"
+      ],
+      "search_keywords": [
+        "智能遥控钥匙",
+        "遥控钥匙",
+        "智能钥匙",
+        "车钥匙",
+        "遥控器",
+        "低压蓄电池",
+        "电瓶",
+        "蓄电池",
+        "电池",
+        "蓄电池电量",
+        "电瓶电量"
+      ],
+      "confidence": {
+        "top1_doc_id": 378,
+        "top1_score": 4.712434768676758,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": true,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却",
+      "enhanced_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却"
+    },
+    {
+      "question_id": 37,
+      "question": "车辆长期停放要注意什么？",
+      "key_terms": [],
+      "expanded_queries": [
+        "车辆长期停放要注意什么？"
+      ],
+      "search_keywords": [
+        "要注意什么"
+      ],
+      "confidence": {
+        "top1_doc_id": 366,
+        "top1_score": 13.786962079629719,
+        "top3_max_overlap": 0,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "电枪的额定功率。■禁止在未按压供电枪按钮状态下强行拔出供电枪。■供电枪不使用时，应妥善做好防护措施。■如发现供电枪受潮，应停止使用，定期去除灰尘等杂物。■供电枪日常使用应注意防止外力损伤。说明！□对外供电需使用专用供电枪，供电枪为精品件，可以联系Lynk &\nCo领克中心购买。□插入小功率用电器（＜",
+      "enhanced_top1_text": "电枪的额定功率。■禁止在未按压供电枪按钮状态下强行拔出供电枪。■供电枪不使用时，应妥善做好防护措施。■如发现供电枪受潮，应停止使用，定期去除灰尘等杂物。■供电枪日常使用应注意防止外力损伤。说明！□对外供电需使用专用供电枪，供电枪为精品件，可以联系Lynk &\nCo领克中心购买。□插入小功率用电器（＜"
+    },
+    {
+      "question_id": 38,
+      "question": "新车磨合期要注意什么？",
+      "key_terms": [
+        "新车磨合期",
+        "新车磨合",
+        "磨合期"
+      ],
+      "expanded_queries": [
+        "新车磨合期要注意什么？",
+        "新车磨合要注意什么？",
+        "磨合期要注意什么？",
+        "车辆磨合要注意什么？"
+      ],
+      "search_keywords": [
+        "新车磨合",
+        "磨合期",
+        "车辆磨合",
+        "新车磨合期",
+        "新车注意事项",
+        "要注意什么"
+      ],
+      "confidence": {
+        "top1_doc_id": 384,
+        "top1_score": 13.455827167213663,
+        "top3_max_overlap": 1,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "损坏（割伤或裂缝等），并不定期检查是否\n存在异常磨损。■请注意避免让轮胎接触到润滑脂、润滑油和燃油。■更换新轮胎后，一段时间内，建议不要高速行驶。■请注意不要急转弯或急加速。■拆除后的车轮或轮胎尽量存放在凉爽、干燥、阴暗的地方。切勿\n将其放在离溶剂、汽油、机油等较近的位置。■在路况较差或有减速带的道",
+      "enhanced_top1_text": "损坏（割伤或裂缝等），并不定期检查是否\n存在异常磨损。■请注意避免让轮胎接触到润滑脂、润滑油和燃油。■更换新轮胎后，一段时间内，建议不要高速行驶。■请注意不要急转弯或急加速。■拆除后的车轮或轮胎尽量存放在凉爽、干燥、阴暗的地方。切勿\n将其放在离溶剂、汽油、机油等较近的位置。■在路况较差或有减速带的道"
+    },
+    {
+      "question_id": 39,
+      "question": "轮胎怎么保养？",
+      "key_terms": [
+        "保养",
+        "轮胎"
+      ],
+      "expanded_queries": [
+        "轮胎怎么保养？",
+        "轮胎怎么车辆保养？",
+        "轮胎怎么维护？",
+        "轮胎怎么保养周期？"
+      ],
+      "search_keywords": [
+        "车辆保养",
+        "保养",
+        "维护",
+        "保养周期",
+        "保养项目",
+        "保养服务",
+        "轮胎",
+        "车轮",
+        "车胎",
+        "轮胎保养",
+        "汽车轮胎"
+      ],
+      "confidence": {
+        "top1_doc_id": 383,
+        "top1_score": 12.398280816952804,
+        "top3_max_overlap": 5,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "辆失控。■为满足严格的车辆稳定性和操控性要求，建议安装Lynk & Co领克\n汽车推荐的车轮/轮胎。因安装不适用的车轮/轮胎而造成的损\n坏，不在您的车辆保修范围内。对于此类安装造成的死亡、伤害\n或损失，Lynk & Co领克不承担任何责任。保养和维护\n注意！■给轮胎充气后，请务必重新安装气门防尘盖，",
+      "enhanced_top1_text": "辆失控。■为满足严格的车辆稳定性和操控性要求，建议安装Lynk & Co领克\n汽车推荐的车轮/轮胎。因安装不适用的车轮/轮胎而造成的损\n坏，不在您的车辆保修范围内。对于此类安装造成的死亡、伤害\n或损失，Lynk & Co领克不承担任何责任。保养和维护\n注意！■给轮胎充气后，请务必重新安装气门防尘盖，"
+    },
+    {
+      "question_id": 40,
+      "question": "车身怎么清洁？",
+      "key_terms": [],
+      "expanded_queries": [
+        "车身怎么清洁？"
+      ],
+      "search_keywords": [],
+      "confidence": {
+        "top1_doc_id": 378,
+        "top1_score": 2.0476274490356445,
+        "top3_max_overlap": 0,
+        "is_magnet_doc": true,
+        "should_expand": true,
+        "reason": "magnet_doc_without_keyword_overlap"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却",
+      "enhanced_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却"
+    },
+    {
+      "question_id": 41,
+      "question": "道路救援电话是多少？",
+      "key_terms": [
+        "道路救援",
+        "救援电话"
+      ],
+      "expanded_queries": [
+        "道路救援电话是多少？",
+        "救援电话电话是多少？",
+        "紧急救援电话是多少？",
+        "车辆救援电话是多少？"
+      ],
+      "search_keywords": [
+        "道路救援",
+        "救援电话",
+        "紧急救援",
+        "车辆救援",
+        "4006-010101",
+        "是多少"
+      ],
+      "confidence": {
+        "top1_doc_id": 378,
+        "top1_score": 4.320348739624023,
+        "top3_max_overlap": 1,
+        "is_magnet_doc": true,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却",
+      "enhanced_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却"
+    },
+    {
+      "question_id": 42,
+      "question": "车辆故障灯亮了怎么办？",
+      "key_terms": [
+        "故障灯"
+      ],
+      "expanded_queries": [
+        "车辆故障灯亮了怎么办？",
+        "车辆指示灯和警告灯亮了怎么办？",
+        "车辆指示灯亮了怎么办？",
+        "车辆警告灯亮了怎么办？"
+      ],
+      "search_keywords": [
+        "指示灯和警告灯",
+        "指示灯",
+        "警告灯",
+        "故障灯",
+        "警示灯",
+        "警告指示灯"
+      ],
+      "confidence": {
+        "top1_doc_id": 215,
+        "top1_score": 4.158524513244629,
+        "top3_max_overlap": 3,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "正常探测到前车，这可能导致Lynk Co-Pilot\n车辆加速，需要驾驶员根据实际工况适当作出反应。驾驶辅助\n■Lynk Co-Pilot系统可能识别道路边沿（墙体，护栏，路边石，草\n地，绿化带，沥青缝连接）为车道线从而进行工作，驾驶员需保\n持警觉。说明！□Lynk Co-Pilot出现故障时，\n图",
+      "enhanced_top1_text": "正常探测到前车，这可能导致Lynk Co-Pilot\n车辆加速，需要驾驶员根据实际工况适当作出反应。驾驶辅助\n■Lynk Co-Pilot系统可能识别道路边沿（墙体，护栏，路边石，草\n地，绿化带，沥青缝连接）为车道线从而进行工作，驾驶员需保\n持警觉。说明！□Lynk Co-Pilot出现故障时，\n图"
+    },
+    {
+      "question_id": 43,
+      "question": "电瓶没电了怎么启动？",
+      "key_terms": [
+        "电瓶",
+        "启动"
+      ],
+      "expanded_queries": [
+        "电瓶没电了怎么启动？",
+        "低压蓄电池没电了怎么启动？",
+        "蓄电池没电了怎么启动？",
+        "电池没电了怎么启动？"
+      ],
+      "search_keywords": [
+        "低压蓄电池",
+        "电瓶",
+        "蓄电池",
+        "电池",
+        "蓄电池电量",
+        "电瓶电量",
+        "车辆启动",
+        "启动",
+        "点火",
+        "启动车辆",
+        "发动机启动",
+        "车辆点火"
+      ],
+      "confidence": {
+        "top1_doc_id": 411,
+        "top1_score": 14.446056599113856,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "精心照顾好您的爱车，如果Lynk & Co领\n克中心认为车辆可以在路旁及时修理，该方式会被首先考虑。服务内容主要包括：\n■较为简单的且可以现场解决的机械故障\n如果您的爱车遇到了一些小的故障，Lynk & Co领克中心会派出一\n名专业技师为您提供救援服务，尽可能当场解决问题，让您的爱\n车可以再次正常行",
+      "enhanced_top1_text": "精心照顾好您的爱车，如果Lynk & Co领\n克中心认为车辆可以在路旁及时修理，该方式会被首先考虑。服务内容主要包括：\n■较为简单的且可以现场解决的机械故障\n如果您的爱车遇到了一些小的故障，Lynk & Co领克中心会派出一\n名专业技师为您提供救援服务，尽可能当场解决问题，让您的爱\n车可以再次正常行"
+    },
+    {
+      "question_id": 44,
+      "question": "紧急情况下怎么解锁车门？",
+      "key_terms": [
+        "车门"
+      ],
+      "expanded_queries": [
+        "紧急情况下怎么解锁车门？",
+        "紧急情况下怎么解锁车门系统？",
+        "紧急情况下怎么解锁车门锁？",
+        "紧急情况下怎么解锁车门解锁？"
+      ],
+      "search_keywords": [
+        "车门系统",
+        "车门",
+        "车门锁",
+        "车门解锁",
+        "门锁"
+      ],
+      "confidence": {
+        "top1_doc_id": 420,
+        "top1_score": 18.825854951437908,
+        "top3_max_overlap": 4,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "放平车门外把手，然后重新拉\n动车门外把手，打开驾驶员侧车门。驾驶员侧车门锁止\n拉动驾驶员侧车门把手。插入机械钥匙。转动钥匙至一定角度后，拔出机械钥匙并放平车门外把手，然\n后关闭驾驶员侧车门。说明！□解锁/锁止时请将车门外把手斜拉到底并保持，以便于更好地完\n成解锁操作。□使用机械钥匙解锁车辆，会触发防",
+      "enhanced_top1_text": "放平车门外把手，然后重新拉\n动车门外把手，打开驾驶员侧车门。驾驶员侧车门锁止\n拉动驾驶员侧车门把手。插入机械钥匙。转动钥匙至一定角度后，拔出机械钥匙并放平车门外把手，然\n后关闭驾驶员侧车门。说明！□解锁/锁止时请将车门外把手斜拉到底并保持，以便于更好地完\n成解锁操作。□使用机械钥匙解锁车辆，会触发防"
+    },
+    {
+      "question_id": 45,
+      "question": "牵引车辆要注意什么？",
+      "key_terms": [
+        "牵引车辆",
+        "牵引"
+      ],
+      "expanded_queries": [
+        "牵引车辆要注意什么？",
+        "车辆牵引要注意什么？",
+        "牵引要注意什么？",
+        "拖车要注意什么？"
+      ],
+      "search_keywords": [
+        "车辆牵引",
+        "牵引",
+        "拖车",
+        "牵引车辆",
+        "车辆拖拽",
+        "要注意什么"
+      ],
+      "confidence": {
+        "top1_doc_id": 423,
+        "top1_score": 19.68976692571148,
+        "top3_max_overlap": 4,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "功能。2 踩下制动踏板，将变速器挂入空挡（N）。3 长按点火开关，熄火车辆。4 牵引车辆至平板拖车。5 车辆被牵引至平板拖车后，为确保车辆驻车安全性，请将变速器\n挂入驻车挡（P）并启用电子驻车制动（EPB）。警告！■车辆被牵引至拖车时，禁止任何人或物体在拖车后面。■牵引车辆时，禁止乘客留在车内。注意",
+      "enhanced_top1_text": "功能。2 踩下制动踏板，将变速器挂入空挡（N）。3 长按点火开关，熄火车辆。4 牵引车辆至平板拖车。5 车辆被牵引至平板拖车后，为确保车辆驻车安全性，请将变速器\n挂入驻车挡（P）并启用电子驻车制动（EPB）。警告！■车辆被牵引至拖车时，禁止任何人或物体在拖车后面。■牵引车辆时，禁止乘客留在车内。注意"
+    },
+    {
+      "question_id": 46,
+      "question": "三角警示牌在哪里？",
+      "key_terms": [
+        "三角警示牌",
+        "警示牌"
+      ],
+      "expanded_queries": [
+        "三角警示牌在哪里？",
+        "警示牌在哪里？",
+        "三角架在哪里？",
+        "警示三角在哪里？"
+      ],
+      "search_keywords": [
+        "三角警示牌",
+        "警示牌",
+        "三角架",
+        "警示三角",
+        "三角牌",
+        "在哪"
+      ],
+      "confidence": {
+        "top1_doc_id": 424,
+        "top1_score": 20.52984548262015,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 3,
+      "enhanced_max_relevance": 3,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "，请将牵引环与牵引盖恢复原状态。注意！■车辆的位置和离地间隙决定了车辆是否能用牵引环拉上平板拖\n车。如果牵引车坡道的角度过大，或车辆下方的离地间隙不足，\n用牵引环牵引车辆则可能造成损坏。安全背心和三角警示牌\n如果发生紧急情况或故障，令车辆滞留在交通道路中，您应该设置三\n角警示牌，以警示其他道路使用者",
+      "enhanced_top1_text": "，请将牵引环与牵引盖恢复原状态。注意！■车辆的位置和离地间隙决定了车辆是否能用牵引环拉上平板拖\n车。如果牵引车坡道的角度过大，或车辆下方的离地间隙不足，\n用牵引环牵引车辆则可能造成损坏。安全背心和三角警示牌\n如果发生紧急情况或故障，令车辆滞留在交通道路中，您应该设置三\n角警示牌，以警示其他道路使用者"
+    },
+    {
+      "question_id": 47,
+      "question": "补胎工具怎么使用？",
+      "key_terms": [
+        "补胎工具",
+        "补胎"
+      ],
+      "expanded_queries": [
+        "补胎工具怎么使用？",
+        "补胎怎么使用？",
+        "补胎液怎么使用？",
+        "轮胎修补怎么使用？"
+      ],
+      "search_keywords": [
+        "补胎工具",
+        "补胎",
+        "补胎液",
+        "轮胎修补",
+        "补胎套装",
+        "怎么使用"
+      ],
+      "confidence": {
+        "top1_doc_id": 378,
+        "top1_score": 4.032025337219238,
+        "top3_max_overlap": 3,
+        "is_magnet_doc": true,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却",
+      "enhanced_top1_text": "现故障，联系Lynk & Co领克\n中心进行检查。■制动液有毒。请保持制动液容器密封，避免儿童接触。如误服制\n动液，请立即就医。■如制动液与皮肤接触或进入眼睛，请立即用大量清水冲洗。注意！■建议使用Lynk & Co领克原厂纯正“DOT4”制动液。■请务必使用处于保质期内且未使用过的制动液。检查冷却"
+    },
+    {
+      "question_id": 48,
+      "question": "安全带怎么正确佩戴？",
+      "key_terms": [
+        "安全带"
+      ],
+      "expanded_queries": [
+        "安全带怎么正确佩戴？",
+        "座椅安全带怎么正确佩戴？",
+        "安全带使用怎么正确佩戴？"
+      ],
+      "search_keywords": [
+        "安全带",
+        "座椅安全带",
+        "安全带使用"
+      ],
+      "confidence": {
+        "top1_doc_id": 93,
+        "top1_score": 14.207778996470978,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "任何碰撞之后，都应让Lynk & Co领克中心进行检查。说明！□安全模式触发后，不得驾驶或拖动车辆。必须使用平板拖车将车\n辆运输至Lynk & Co领克中心，进行检查和修理。安全带\n安全带作用\n发生碰撞事故时，正确佩戴安全带可以降低人员伤害，保护乘员头部\n和胸部免受损伤。警告！■每次出行前，每位乘员",
+      "enhanced_top1_text": "任何碰撞之后，都应让Lynk & Co领克中心进行检查。说明！□安全模式触发后，不得驾驶或拖动车辆。必须使用平板拖车将车\n辆运输至Lynk & Co领克中心，进行检查和修理。安全带\n安全带作用\n发生碰撞事故时，正确佩戴安全带可以降低人员伤害，保护乘员头部\n和胸部免受损伤。警告！■每次出行前，每位乘员"
+    },
+    {
+      "question_id": 49,
+      "question": "儿童安全座椅怎么安装？",
+      "key_terms": [
+        "儿童安全座椅"
+      ],
+      "expanded_queries": [
+        "儿童安全座椅怎么安装？",
+        "儿童座椅怎么安装？",
+        "儿童约束系统怎么安装？",
+        "儿童车座怎么安装？"
+      ],
+      "search_keywords": [
+        "儿童安全座椅",
+        "儿童座椅",
+        "儿童约束系统",
+        "儿童车座"
+      ],
+      "confidence": {
+        "top1_doc_id": 130,
+        "top1_score": 7.300354957580566,
+        "top3_max_overlap": 2,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 1,
+      "enhanced_max_relevance": 1,
+      "original_has_relevant": false,
+      "enhanced_has_relevant": false,
+      "improved": false,
+      "original_top1_text": "带用于正向儿童安全座椅。Lynk & Co领克建议，体型较小\n的儿童应尽量乘坐在反向儿童安全座椅中。推荐的儿童安全座椅规格\n选择合适的儿童安全座椅装置\n市场上有各种类型的儿童安全座椅，建议您使用经过批准且适合您的\n孩子的儿童座椅。三款基本的儿童安全座椅如下：\n■反向儿童座椅\n■正向儿童座椅\n■辅助软",
+      "enhanced_top1_text": "带用于正向儿童安全座椅。Lynk & Co领克建议，体型较小\n的儿童应尽量乘坐在反向儿童安全座椅中。推荐的儿童安全座椅规格\n选择合适的儿童安全座椅装置\n市场上有各种类型的儿童安全座椅，建议您使用经过批准且适合您的\n孩子的儿童座椅。三款基本的儿童安全座椅如下：\n■反向儿童座椅\n■正向儿童座椅\n■辅助软"
+    },
+    {
+      "question_id": 50,
+      "question": "防盗系统怎么开启？",
+      "key_terms": [],
+      "expanded_queries": [
+        "防盗系统怎么开启？"
+      ],
+      "search_keywords": [
+        "怎么开"
+      ],
+      "confidence": {
+        "top1_doc_id": 42,
+        "top1_score": 18.373760048096194,
+        "top3_max_overlap": 0,
+        "is_magnet_doc": false,
+        "should_expand": false,
+        "reason": "high_confidence"
+      },
+      "expansion_triggered": false,
+      "original_max_relevance": 2,
+      "enhanced_max_relevance": 2,
+      "original_has_relevant": true,
+      "enhanced_has_relevant": true,
+      "improved": false,
+      "original_top1_text": "屏显示报警系统故障等指示性信息时，表示报警系统存\n在故障。请联系Lynk & Co领克中心进行检查。开启/关闭防盗系统\n防盗系统在车辆上锁时自动激活，锁止车辆10 秒后，进入戒备状\n态。解锁车辆后，防盗系统自动关闭。说明！□如果某侧车门未关闭，则不能锁止车辆和开启防盗系统。□锁止车辆时，若尾门和机舱",
+      "enhanced_top1_text": "屏显示报警系统故障等指示性信息时，表示报警系统存\n在故障。请联系Lynk & Co领克中心进行检查。开启/关闭防盗系统\n防盗系统在车辆上锁时自动激活，锁止车辆10 秒后，进入戒备状\n态。解锁车辆后，防盗系统自动关闭。说明！□如果某侧车门未关闭，则不能锁止车辆和开启防盗系统。□锁止车辆时，若尾门和机舱"
+    }
+  ]
+}

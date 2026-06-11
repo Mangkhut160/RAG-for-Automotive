@@ -1,0 +1,29 @@
+{
+  "embedding_model_path": "./all-MiniLM-L6-v2",
+  "llm_path": "./model/model_weight",
+  "rag_data_path": "./data/data.pdf",
+  "roberta-base_path": "./roberta",
+  "cross-encoder_path": "./ms-marco-TinyBERT-L-2-v2",
+  "rag_retrieval_top_k": 1,
+
+  "intent_model_path": "./bert",
+  "ner_model_path": "./nermodel",
+
+  "chunk_size": 300,
+  "chunk_overlap": 50,
+  "min_chunk_size": 50,
+  "chunk_strategy": "auto",
+
+  "vector_dbindex_path": "./data/index.faiss",
+  "vector_vectors_path": "./data/vectors.npy",
+  "text_mapping_path": "./data/text_mapping.json",
+
+  "tiny_bert_model_path": "./tinybert",
+  "knowledge_graph_search_number": 1,
+
+  "elasticsearch_host": "http://localhost:9200",
+  "elasticsearch_index": "sousuoyinqing",
+
+  "blip_model_path": "./blip_file",
+  "summary_model_path": "./mt5_small"
+}
